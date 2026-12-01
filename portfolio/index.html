@@ -60,7 +60,7 @@ h2,h3{break-after:avoid}
 <header>
 <h1>김영근</h1>
 <p class="sub">보안 솔루션 구축 · 기술지원 · ISMS 운영</p>
-<div><a href="mailto:gworld399@naver.com">gworld399@naver.com</a></div>
+<div><a href="mailto:gworld399@naver.com">gworld399@naver.com</a> · <a href="https://github.com/gravity-collab">github.com/gravity-collab</a> · <a href="https://nonegravity.tistory.com">블로그 drill0g</a></div>
 <ul class="tags">
 <li>접근통제 · 계정관리</li>
 <li>방화벽 정책관리</li>
@@ -74,6 +74,7 @@ h2,h3{break-after:avoid}
 <h2>프로필 요약</h2>
 <div class="card">
 <p style="margin-top:0">보안 솔루션의 아키텍처와 구동에 대한 교육을 하던 김영근입니다. 접근통제·계정관리부터 방화벽 정책관리, 클라우드 인프라 구축까지 다양한 보안 솔루션 프로젝트를 수행해왔고, 지금은 1인 전산팀으로 ISMS 인증 심사 대응을 맡고 있습니다.</p>
+<p>벤더 쪽에서 솔루션을 납품하던 시절에는 고객사의 심사 대응을 옆에서 지원했고, 지금은 직접 결함을 받아 보완조치 계획을 세우고 증적을 만드는 쪽에 있습니다. 결함 하나를 고칠 때 "다음 달에도 같은 품질로 돌아가는가"를 기준으로 점검 절차와 도구를 함께 만드는 것을 중요하게 생각합니다.</p>
 <h3>주요 담당 분야</h3>
 <ul>
 <li>사용자 접근통제 · 계정관리 솔루션 구축/운영</li>
@@ -150,8 +151,86 @@ h2,h3{break-after:avoid}
 <div class="grid">
 <div class="card"><h3>접근통제 · 계정관리</h3><p>AD/OKTA 연동, API 기반 인사연동, 계정 라이프사이클 관리</p></div>
 <div class="card"><h3>방화벽 정책관리</h3><p>다양한 벤더(Fortinet · Ahnlab 등) 연동 및 정책 이중화 구성</p></div>
-<div class="card"><h3>ISMS 심사대응</h3><p>1인체계 ISMS 심사대응</p></div>
+<div class="card"><h3>ISMS 심사대응</h3><p>1인 체계로 사후심사 대응, 결함별 보완조치 계획·내역서 작성, 월간 점검과 결재 증적 관리, 내부관리계획 개정</p></div>
 <div class="card"><h3>기술교육 · 고객대응</h3><p>파트너 · 고객사 대면교육, PoC/BMT 대응, 장애지원</p></div>
+</div>
+</section>
+
+<section>
+<h2>주요 프로젝트 사례</h2>
+<p class="role" style="margin-top:-6px">현 직장(1인 전산팀)에서 직접 수행한 일입니다. 내부 정보(IP, 계정, 거래처)는 빼고 적었습니다.</p>
+
+<div class="card" style="margin-bottom:14px">
+<div class="job-head"><h3>ISMS 사후심사 결함 보완 — 개인정보 다운로드 감사 체계</h3><span class="period">2026.09 ~ 2026.12</span></div>
+<p class="role"><span class="chip">ISMS 2.8.3 계열</span> <span class="chip">PowerShell</span> <span class="chip">내부관리계획</span></p>
+<ul>
+<li><b>문제</b> 쇼핑몰 관리자·고객상담 솔루션의 개인정보 다운로드에 임계치 기준이 없고, 다운로드 사유와 정보주체 기록이 비어 있다는 결함</li>
+<li><b>조치</b> 내부관리계획에 다운로드 임계치(인원·횟수·조회 건수)를 별표로 신설, 월간 점검표를 간소화, 관리 로그를 담당자별로 집계해 임계치 초과·사유 미기재 건을 자동 판정하는 PowerShell 점검 도구 작성</li>
+<li><b>결과</b> 매월 "로그 내려받기 → 도구 실행 → 소명·판정 → CPO 결재"로 매월 반복되는 점검 절차 확립. 점검 중 발견한 불필요한 취급자 권한은 회수 조치로 연결</li>
+</ul>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<div class="job-head"><h3>랜섬웨어 대비 인프라 보안 점검 · 백업 체계 보강</h3><span class="period">2026.11</span></div>
+<p class="role"><span class="chip">방화벽</span> <span class="chip">NAS</span> <span class="chip">백업·복구</span></p>
+<ul>
+<li><b>문제</b> 랜섬웨어 대응 관점에서 사내 인프라의 외부 노출 현황과 백업 복구 가능성을 점검할 필요가 있었음</li>
+<li><b>조치</b> 방화벽 정책과 서버 서비스 설정을 읽기 전용으로 점검하고, 개선이 필요한 항목은 위험도와 함께 보고. 파일서버에 스냅샷 기반 보존 정책을 적용하고 불필요한 서비스를 정리</li>
+<li><b>결과</b> 백업본 복원 테스트로 원본과 해시 일치를 확인해 복구 가능성 증적 확보. 남은 개선 과제는 일정과 함께 정리</li>
+</ul>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<div class="job-head"><h3>사무실 보안점검표 웹 시스템 자체 구축 · 운영</h3><span class="period">2026.09 ~ 현재</span></div>
+<p class="role"><span class="chip">PHP</span> <span class="chip">Docker</span> <span class="chip">nginx · php-fpm</span></p>
+<ul>
+<li><b>문제</b> 전 직원 월간 보안점검표를 종이로 받아 제출 여부와 서명을 수기로 대조하느라 담당자 업무가 반복됨</li>
+<li><b>조치</b> 사내망 전용 점검표 웹 시스템을 만들고 전자서명(캔버스 서명), 담당자 확인 도장, 망분리 부서용 서면 접수 기능을 추가. 담당자 본인 점검표는 내부감사자가 승인하도록 해 자기 승인을 막음</li>
+<li><b>결과</b> PHP 취약점 권고가 나왔을 때 NAS 기본 패키지로는 패치 버전을 쓸 수 없어, 서비스를 Docker 컨테이너(nginx + php-fpm)로 옮겨 최신 버전으로 대응. 이후 KISA 권고가 나오면 이미지 교체로 대응할 수 있는 구조를 갖춤</li>
+</ul>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<div class="job-head"><h3>ERP 운영 데이터 정합성 관리</h3><span class="period">2026.10 ~ 현재</span></div>
+<p class="role"><span class="chip">SQL</span> <span class="chip">변경관리</span></p>
+<ul>
+<li><b>문제</b> 현업에서 ERP 화면의 데이터 오류와 데이터 변경 요청이 수시로 들어옴</li>
+<li><b>조치</b> 화면과 DB 구조를 추적해 원인을 확인하고, 개발 서버 재현 → 백업 → 승인 후 운영 반영 순서로 데이터를 보정. 재발 방지가 필요한 건은 개발자와 협의</li>
+<li><b>결과</b> 운영 DB 변경을 백업과 승인 절차를 거쳐 처리하는 변경관리 방식으로 정착</li>
+</ul>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<div class="job-head"><h3>주문취소 누락 모니터링 자동화 개선</h3><span class="period">2026.10</span></div>
+<p class="role"><span class="chip">Google Apps Script</span> <span class="chip">쇼핑몰 API</span></p>
+<ul>
+<li><b>문제</b> 고객 취소 요청이 처리되지 않은 건을 잡는 자동화가 오탐을 쏟아내 실제 누락이 묻힘</li>
+<li><b>조치</b> 쇼핑몰 주문 API 응답을 분석해 마켓 주문, 입금 전 취소, 품절, 운영자 취소 등 제외 조건을 추가하고 기존 기록 전체를 재판정</li>
+<li><b>결과</b> 기존 경보 810건 중 748건을 오탐으로 정리하고 실제 확인이 필요한 63건만 남김. 알림 메일도 신규·미처리 기준으로 나눠 담당자가 바로 처리할 수 있게 함</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="job-head"><h3>Windows 10/11 무인 설치 USB</h3><span class="period">2026.11 · <a href="https://github.com/gravity-collab/gravity_Portfolio/tree/main/win-unattended-usb">GitHub</a></span></div>
+<p class="role"><span class="chip">autounattend.xml</span> <span class="chip">PowerShell</span> <span class="chip">winget</span></p>
+<ul>
+<li>PC 교체·퇴사자 PC 초기화 때 반복되던 OS 설치와 기본 앱 설치를 USB 하나로 자동화</li>
+<li>첫 로그인 직후 winget이 아직 등록되지 않는 문제를 재시도·공식 패키지 직접 설치 폴백으로 해결하고, 모든 단계를 로그로 남기도록 설계</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>기술 스택</h2>
+<div class="card">
+<h3>보안 · 인증</h3>
+<p style="margin:0">ISMS 관리체계 운영, 접근통제·계정관리 솔루션, 방화벽 정책관리(Fortinet · Ahnlab 등), DLP · VPN, SIEM · SOAR 파트너 협업, 망분리</p>
+<h3>인프라</h3>
+<p style="margin:0">Linux(리눅스마스터 2급), Windows, VMware, NAS, Docker, RAID · 서버 이중화, VLAN · VDOM</p>
+<h3>데이터 · 자동화</h3>
+<p style="margin:0">Oracle SQL, Shell Script, PowerShell, Python, Google Apps Script, REST API 연동</p>
+<h3>협업 · SaaS 관리</h3>
+<p style="margin:0">Microsoft 365, Google Workspace, 그룹웨어 계정·라이선스 관리, Notion, GitHub</p>
 </div>
 </section>
 
